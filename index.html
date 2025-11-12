@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trombetas & Festas 2025 - Gestão de Convidados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <img src="banner.jpg" alt="Banner Trombetas e Festas 2025" class="banner-img" />
+		<br/>
+            <h1>Igreja Cristã Maranata</h1>
+        </header>
+
+        <nav>
+            <button id="show-form-btn" class="active">Cadastrar Convidado</button>
+            <button id="show-list-btn">Lista de Convidados</button>
+        </nav>
+
+        <main>
+            <section id="form-section">
+                <h3>Novo Convidado</h3>
+                <form id="guest-form">
+                    <input type="hidden" id="guest-id">
+                    
+                    <div class="form-group">
+                        <label for="guest-name">Nome do Convidado</label>
+                        <input type="text" id="guest-name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="guest-phone">Telefone de Contato</label>
+                        <input type="tel" id="guest-phone" placeholder="(XX) XXXXX-XXXX">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="guest-age-group">Faixa Etária</label>
+                        <select id="guest-age-group">
+                            <option value="Adulto">Adulto</option>
+                            <option value="Jovem">Jovem</option>
+                            <option value="Criança">Criança</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="guest-host">Anfitrião (Quem Convidou?)</label>
+                        <input type="text" id="guest-host" required>
+                    </div>
+                    
+                    <button type="submit" id="save-button" class="btn-primary">Adicionar Convidado</button>
+                </form>
+            </section>
+
+            <section id="list-section" class="hidden">
+                <div class="list-header">
+                    <h3>Convidados Lançados</h3>
+                    <button id="generate-pdf-btn" class="btn-secondary">Gerar PDF</button>
+                </div>
+                
+                <div class="table-wrapper">
+                    <table id="guest-list-table">
+                        <thead>
+                            <tr>
+                                <th>Nome</th>
+                                <th>Telefone</th>
+                                <th>Faixa Etária</th>
+                                <th>Anfitrião</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="guest-list-body">
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.23/jspdf.plugin.autotable.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>

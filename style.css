@@ -1,0 +1,227 @@
+/* Importando uma fonte para legibilidade */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+:root {
+    --color-background: #0c101f; /* Azul escuro do banner */
+    --color-text: #ffffff;
+    --color-text-secondary: #b0b8d1;
+    --color-primary-accent: #e0c27c; /* Dourado das trombetas */
+    --color-card-bg: #1a203a;
+    --color-border: #3a4161;
+    --color-danger: #e74c3c;
+    --color-danger-hover: #c0392b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: var(--color-card-bg);
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+header {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.banner-img {
+    width: 100%;
+    height: auto;
+    /* Remove a borda preta inferior da imagem original */
+    display: block;
+    margin-bottom: -10px; 
+}
+
+header h2 {
+    font-weight: 300;
+    color: var(--color-text-secondary);
+    margin-top: 10px;
+}
+
+nav {
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+nav button {
+    flex-grow: 1;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: 700;
+    background-color: transparent;
+    border: none;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+nav button:hover {
+    color: var(--color-text);
+}
+
+nav button.active {
+    color: var(--color-primary-accent);
+    border-bottom: 3px solid var(--color-primary-accent);
+}
+
+main {
+    padding: 30px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Estilos do Formulário */
+#form-section h3 {
+    text-align: center;
+    color: var(--color-primary-accent);
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+    color: var(--color-text-secondary);
+}
+
+input[type="text"],
+input[type="tel"],
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-background);
+    border-radius: 5px;
+    color: var(--color-text);
+    font-size: 16px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: var(--color-primary-accent);
+    box-shadow: 0 0 8px rgba(224, 194, 124, 0.3);
+}
+
+/* Estilos dos Botões */
+.btn-primary {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: 700;
+    background-color: var(--color-primary-accent);
+    color: var(--color-background);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+    box-shadow: 0 4px 15px rgba(224, 194, 124, 0.2);
+}
+
+.btn-secondary {
+    padding: 10px 15px;
+    background-color: transparent;
+    color: var(--color-primary-accent);
+    border: 2px solid var(--color-primary-accent);
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-primary-accent);
+    color: var(--color-background);
+}
+
+.btn-action {
+    padding: 6px 10px;
+    margin-right: 5px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.btn-edit {
+    background-color: #3498db; /* Azul para editar */
+    color: white;
+}
+.btn-edit:hover { background-color: #2980b9; }
+
+.btn-delete {
+    background-color: var(--color-danger);
+    color: white;
+}
+.btn-delete:hover { background-color: var(--color-danger-hover); }
+
+/* Estilos da Lista */
+.list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.list-header h3 {
+    color: var(--color-primary-accent);
+    font-size: 24px;
+}
+
+.table-wrapper {
+    overflow-x: auto; /* Para responsividade em telas pequenas */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 12px 15px;
+    border-bottom: 1px solid var(--color-border);
+    text-align: left;
+}
+
+thead th {
+    background-color: rgba(0, 0, 0, 0.2);
+    color: var(--color-text-secondary);
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+td:last-child {
+    white-space: nowrap; /* Impede que os botões quebrem linha */
+}
